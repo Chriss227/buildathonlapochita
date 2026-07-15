@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.log
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.tsbuildinfo
+.tools/
+.vscode/
+.idea/
+/dev/uploads/
